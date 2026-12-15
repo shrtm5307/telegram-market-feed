@@ -15,21 +15,21 @@
   "limit_bytes": 5497558138880,
   "pending": 0,
   "skipped": 0,
-  "uploaded_bytes": 77544,
-  "uploaded_files": 2,
-  "usage_bytes": 166869049
+  "uploaded_bytes": 275433,
+  "uploaded_files": 3,
+  "usage_bytes": 167108716
  },
  "error": null,
  "items_count": 500,
- "last_run_utc": "2026-12-15T00:32:03.277504+00:00",
- "last_success_utc": "2026-12-15T00:32:03.277504+00:00",
+ "last_run_utc": "2026-12-15T00:46:28.120407+00:00",
+ "last_success_utc": "2026-12-15T00:46:28.120407+00:00",
  "links": {
-  "lookups_used": 11,
+  "lookups_used": 2,
   "statuses": {
    "blocked": 27,
    "error": 20,
-   "ok": 171,
-   "timeout": 2
+   "ok": 172,
+   "timeout": 1
   }
  },
  "trigger": "oracle"
