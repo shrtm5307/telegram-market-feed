@@ -4,7 +4,7 @@
   "channel_errors": 0,
   "channels_read": 17,
   "skipped_counts": {
-   "service": 19
+   "service": 20
   },
   "skipped_posts": []
  },
@@ -21,17 +21,16 @@
  },
  "error": null,
  "items_count": 500,
- "last_run_utc": "2026-12-20T08:17:21.492257+00:00",
- "last_success_utc": "2026-12-20T08:17:21.492257+00:00",
+ "last_run_utc": "2026-12-20T08:18:48.168042+00:00",
+ "last_success_utc": "2026-12-20T08:18:48.168042+00:00",
  "links": {
-  "lookups_used": 11,
+  "lookups_used": 8,
   "statuses": {
    "blocked": 36,
-   "error": 12,
+   "error": 20,
    "not_found": 1,
-   "ok": 201,
-   "pending": 8
+   "ok": 201
   }
  },
- "trigger": "oracle"
+ "trigger": "schedule"
 }
