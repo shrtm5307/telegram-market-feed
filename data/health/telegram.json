@@ -21,15 +21,16 @@
  },
  "error": null,
  "items_count": 500,
- "last_run_utc": "2026-12-23T07:01:30.334299+00:00",
- "last_success_utc": "2026-12-23T07:01:30.334299+00:00",
+ "last_run_utc": "2026-12-23T07:17:37.168880+00:00",
+ "last_success_utc": "2026-12-23T07:17:37.168880+00:00",
  "links": {
-  "lookups_used": 0,
+  "lookups_used": 10,
   "statuses": {
    "blocked": 36,
-   "error": 24,
+   "error": 23,
    "not_found": 1,
-   "ok": 225
+   "ok": 225,
+   "pending": 2
   }
  },
  "trigger": "oracle"
