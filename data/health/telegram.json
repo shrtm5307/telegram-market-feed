@@ -4,7 +4,7 @@
   "channel_errors": 0,
   "channels_read": 17,
   "skipped_counts": {
-   "service": 21
+   "service": 20
   },
   "skipped_posts": []
  },
@@ -14,22 +14,22 @@
   "failed": 0,
   "limit_bytes": 5497558138880,
   "pending": 0,
-  "skipped": 1,
-  "uploaded_bytes": 124761,
-  "uploaded_files": 2,
-  "usage_bytes": 235035132
+  "skipped": 0,
+  "uploaded_bytes": 441480,
+  "uploaded_files": 3,
+  "usage_bytes": 235396654
  },
  "error": null,
  "items_count": 500,
- "last_run_utc": "2026-12-28T08:02:29.169146+00:00",
- "last_success_utc": "2026-12-28T08:02:29.169146+00:00",
+ "last_run_utc": "2026-12-28T08:17:31.320354+00:00",
+ "last_success_utc": "2026-12-28T08:17:31.320354+00:00",
  "links": {
-  "lookups_used": 13,
+  "lookups_used": 16,
   "statuses": {
    "blocked": 34,
-   "error": 29,
-   "ok": 251,
-   "pending": 3
+   "error": 31,
+   "ok": 249,
+   "pending": 1
   }
  },
  "trigger": "oracle"
